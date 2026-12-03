@@ -1,3 +1,4 @@
+![Ingrid Cristina - Data Science, BI e Supply Chain](banner-github.png)
 # Olá! Eu sou Ingrid Cristina 👋
 
 ### Supply Chain | Ciência de Dados | Business Intelligence | Inteligência Artificial
